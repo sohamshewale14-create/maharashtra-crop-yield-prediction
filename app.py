@@ -46,10 +46,6 @@ st.set_page_config(
 )
 
 
-# ==========================================
-# THEME SELECTOR - TOP RIGHT
-# ==========================================
-
 header_left, header_right = st.columns([8, 2])
 
 with header_right:
@@ -77,9 +73,6 @@ else:
     INPUT = "#f8fbf7"
 
 
-# ==========================================
-# CUSTOM UI DESIGN
-# ==========================================
 
 st.markdown(
     f"""
@@ -239,9 +232,6 @@ st.markdown(
 )
 
 
-# ==========================================
-# SIDEBAR
-# ==========================================
 
 st.sidebar.markdown(
     """
@@ -281,9 +271,6 @@ st.sidebar.divider()
 st.sidebar.caption("🌿 Smart Agriculture | Maharashtra")
 
 
-# ==========================================
-# MAIN HEADER
-# ==========================================
 
 st.markdown(
     """
@@ -312,10 +299,6 @@ st.markdown(
     unsafe_allow_html=True,
 )
 
-
-# ==========================================
-# LOAD DATASET AND MODEL
-# ==========================================
 
 @st.cache_data
 def load_dataset() -> pd.DataFrame:
@@ -377,9 +360,6 @@ except (
     st.stop()
 
 
-# ==========================================
-# INPUT FORM
-# ==========================================
 
 st.markdown(
     '<div class="section-title">🧑‍🌾 शेताची माहिती भरा</div>',
@@ -464,9 +444,6 @@ with st.form("crop_yield_form"):
     )
 
 
-# ==========================================
-# PREDICTION RESULT
-# ==========================================
 
 if submitted:
 
@@ -581,9 +558,7 @@ if submitted:
         )
 
 
-# ==========================================
-# FOOTER
-# ==========================================
+
 
 st.markdown(
     """
@@ -592,7 +567,7 @@ st.markdown(
         <br><br>
         Smart Agriculture • Machine Learning • Better Farming
         <br><br>
-        Developed for Agricultural Data Analysis
+        Developed by SOHAM SHEWALE
     </div>
     """,
     unsafe_allow_html=True,
