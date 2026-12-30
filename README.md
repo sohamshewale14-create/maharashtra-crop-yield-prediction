@@ -1,4 +1,8 @@
-# Maharashtra Crop Yield Prediction
+# maharashtra-crop-yield-prediction
+
+Streamlit app for Maharashtra crop yield prediction using a trained scikit-learn regression pipeline.
+
+## Maharashtra Crop Yield Prediction
 
 A Streamlit application that estimates crop yield in quintals per hectare from district, crop, season, soil, weather, and farm-input values. It uses the supplied Maharashtra CSV and a saved scikit-learn pipeline; the model is loaded at startup and is not retrained on each app run.
 
