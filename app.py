@@ -567,7 +567,7 @@ st.markdown(
         <br><br>
         Smart Agriculture • Machine Learning • Better Farming
         <br><br>
-        Developed by SOHAM SHEWALE
+        Developed for Agricultural Data Analysis
     </div>
     """,
     unsafe_allow_html=True,
